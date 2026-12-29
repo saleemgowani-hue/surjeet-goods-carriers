@@ -3029,7 +3029,7 @@ login_gate()
 for _k in [k for k in st.session_state if str(k).startswith("f_") and k != "f_wa"]:
     st.session_state[_k] = st.session_state[_k]   # doosre page par jaakar wapas aane par aadha bhara form na mite
 init()   # yahan, taaki saare helper functions pehle ban chuke hon (warna agla LR number galat aata tha)
-st.title("🚚 Bolkar LR Bharein")
+st.title("🎤 बोलकर या फॉर्म भरकर LR बनाएं")
 st.caption(cfg("COMPANY_NAME"))
 # ---------- 💾 Backup / Restore (saara data ek file mein; password kabhi file mein nahi jaata) ----------
 def _bk_skip(k):
